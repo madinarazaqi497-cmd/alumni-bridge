@@ -1,0 +1,21 @@
+{
+  "name": "alumni-bridge-server",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CSE8603 | MADINA RAZAQI | 2877911 | niche-14 — Express + PostgreSQL API for alumni mentorship requests",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:setup": "node scripts/setup-db.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}
